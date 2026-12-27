@@ -1,15 +1,133 @@
+
 <!DOCTYPE html>
-<html>
+<html lang="bn">
+
 <head>
-    <title>My First Website</title>
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>আমার Personal Website</title>
+
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
-    <h1>আমার প্রথম ওয়েবসাইট</h1>
+<header>
+    <div class="logo">My Website</div>
 
-    <p>আমি GitHub শিখছি।</p>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#services">Services</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-    <button>Click Here</button>
+<section class="hero" id="home">
+
+    <h1>আমার ওয়েবসাইটে স্বাগতম</h1>
+
+    <p>
+        আমি HTML, CSS এবং JavaScript শিখছি।
+        ভবিষ্যতে নিজের সফটওয়্যার তৈরি করব।
+    </p>
+
+    <a href="#about" class="btn">
+        Learn More
+    </a>
+
+</section>
+
+<section id="about">
+
+    <h2 class="section-title">About Me</h2>
+
+    <div class="about">
+
+        <p>
+            আমি একজন নতুন ওয়েব ডেভেলপার।
+            আমি ওয়েবসাইট, বিজনেস সফটওয়্যার
+            এবং ERP Automation তৈরি শিখছি।
+        </p>
+
+    </div>
+
+</section>
+
+<section id="services">
+
+    <h2 class="section-title">My Services</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Web Design</h3>
+            <p>আধুনিক ওয়েবসাইট ডিজাইন তৈরি।</p>
+        </div>
+
+        <div class="card">
+            <h3>Software</h3>
+            <p>বিভিন্ন ধরনের সফটওয়্যার তৈরি।</p>
+        </div>
+
+        <div class="card">
+            <h3>Automation</h3>
+            <p>ERP ও অন্যান্য কাজ অটোমেশন।</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section id="projects">
+
+    <h2 class="section-title">My Projects</h2>
+
+    <div class="cards">
+
+        <div class="card">
+            <h3>Project 01</h3>
+            <p>Personal Website</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 02</h3>
+            <p>Business Website</p>
+        </div>
+
+        <div class="card">
+            <h3>Project 03</h3>
+            <p>ERP Automation</p>
+        </div>
+
+    </div>
+
+</section>
+
+<section class="contact" id="contact">
+
+    <h2 class="section-title">Contact Me</h2>
+
+    <p>আমার ওয়েবসাইটে আসার জন্য ধন্যবাদ।</p>
+
+    <a href="mailto:your@email.com" class="btn">
+        Send Email
+    </a>
+
+</section>
+
+<footer>
+
+    <p>
+        © 2026 My Website.
+        All Rights Reserved.
+    </p>
+
+</footer>
 
 </body>
 </html>
